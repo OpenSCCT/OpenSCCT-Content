@@ -1,7 +1,7 @@
 {
   "format": "openscct.content",
   "formatVersion": 1,
-  "updated": "2026-12-27T09:20:38Z",
+  "updated": "2026-12-27T09:24:35Z",
   "svmapFormat": "1.2",
   "shared": [
     {
@@ -8605,6 +8605,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-DTK02P-1.0.2-sim.zip",
         "size": 453463,
         "sha256": "7bee712f0265da8311a20b1a348751195512696052049a72ac8a32faaf74e1af"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "759c9464f430e631c3d25cc5aa7ff7d4b575a850f1c9d074782ff2fe13b77f5d",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-DTK02P-759c9464f430e631-v18.zip",
+          "size": 6009060,
+          "sha256": "6469b80dd1e394f6822f254f3a66e54fa3cda6ce1c37bd3c2297f034a317f92e"
+        }
       }
     },
     {
@@ -8651,6 +8661,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-FAC13P-1.0.2-sim.zip",
         "size": 434573,
         "sha256": "2ff415d4ff7d20cb5e7b7a393499f4b2a7c47b503031f5aa39eb455652c263e7"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "312f70f70a0f099e82b69a80ab3b5b20381f6649b1d418e40746fe352387672c",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-FAC13P-312f70f70a0f099e-v18.zip",
+          "size": 4315855,
+          "sha256": "505ab109640fb774b27d4c96970a9f5c794c0549e1a6e2018a75393677c65f00"
+        }
       }
     },
     {
@@ -8697,6 +8717,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-GAR09P-1.0.2-sim.zip",
         "size": 231074,
         "sha256": "20975c6097283e0fbde78a821dc612d4e651a2e2ba09f1a989f0f09a1a9ed6e8"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "2c3a5eed75756c73db25591ebc73449992925567fee66bdb34b7a2c3d67252c6",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-GAR09P-2c3a5eed75756c73-v18.zip",
+          "size": 2976142,
+          "sha256": "0b642baa817bc8bda48114879106ab847cb723df9533adfc62e78a3bc8106f7e"
+        }
       }
     },
     {
@@ -8741,6 +8771,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-INI01P-1.0.2-sim.zip",
         "size": 324023,
         "sha256": "a62414113a95bea1930ca53cedeefdab56a8246a450698ebbbb202450c6b4884"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "a7ebc8ea953aac28d9e987f2fba9f9f1e8a8da02612905c8ba346e095025e515",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-INI01P-a7ebc8ea953aac28-v18.zip",
+          "size": 4606147,
+          "sha256": "0b1ca79049296a4d1f7c8a7c79dc940fb31336d685a3aa0d04ab94217e5e4ec3"
+        }
       }
     },
     {
@@ -8787,6 +8827,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-KRA07P-1.0.2-sim.zip",
         "size": 346422,
         "sha256": "e3bda1da14172f6ed4f7d31883fbb5b35c9e8f6fe8e8766bf13a2648650646c1"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "a14fb1d3f903ae34217fa6d1ce8cec1843079d9c736e3de9938e53d7c6765514",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-KRA07P-a14fb1d3f903ae34-v18.zip",
+          "size": 5851536,
+          "sha256": "3f2f494605256f8b4541baf0f2ed1f73e91d7c726a11c9408cd4f8b50304c996"
+        }
       }
     },
     {
@@ -8833,6 +8883,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16-2/ports-MHO05P-1.0.3-sim.zip",
         "size": 344486,
         "sha256": "8e2c84b1ef1adc2e366d5480745193df2070ede7592ed2d4d1a459fe295d60a9"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "c2c33adc7908b8fa17b6a556af2c7b7bb1a5bde2360592481d5aaaf6dadb9e43",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-MHO05P-c2c33adc7908b8fa-v18.zip",
+          "size": 3223096,
+          "sha256": "8a0829301953840a52954803a7361f62b01059fa8cbc2cb696658b61a3a0f237"
+        }
       }
     },
     {
@@ -8879,6 +8939,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-MIS10P-1.0.2-sim.zip",
         "size": 276567,
         "sha256": "31ea1aa18d6f766280b431c1aba52594adbf017f4bc7529da65611b6818af668"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "ee4ef297366a4e37cade133193e63f036c3aaba56a72741a953e403577b880e8",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-MIS10P-ee4ef297366a4e37-v18.zip",
+          "size": 2886857,
+          "sha256": "9dab25b36f147e9a95138e01abdc6a358a88c965a2b81778507bf879beeae0ff"
+        }
       }
     },
     {
@@ -8924,6 +8994,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-MUS04P-1.0.2-sim.zip",
         "size": 308749,
         "sha256": "dcf96abb054d6648647feee2d69cb55e5e7c041f97660271821dadddfc34a451"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "f88f925408374b6e3cefa5e90784a8fe42e34f8a7fe8bc50e3322c2c135de3cc",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-MUS04P-f88f925408374b6e-v18.zip",
+          "size": 5062963,
+          "sha256": "7769b8547745ec6a0350756652e41ab1778ba05f0865b581972c12a6d337aa4d"
+        }
       }
     },
     {
@@ -8970,6 +9050,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-ORP14P-1.0.2-sim.zip",
         "size": 351791,
         "sha256": "2a38b8145bca2bd880effad8adaf151cd0d24c83923ab0f73153f36eb312cee1"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "fa842a83adca6cd8d095aac4a5166e175bf5e173d4c93ac589fbd31a78b4f6ef",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-ORP14P-fa842a83adca6cd8-v18.zip",
+          "size": 4585618,
+          "sha256": "598a175cb4c4050a1b470f9bfffdfe94886d53c462fad2e2eed76ce2e118a164"
+        }
       }
     },
     {
@@ -9336,6 +9426,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-SCH03P-1.0.2-sim.zip",
         "size": 254236,
         "sha256": "a3cd56ff6ac1de5714f7a292057f1c5f0d1475e2580f4e03d43f17c05006ce49"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "594829853a45f4cf17efe57ec434c08f8490c5d4fa9226394c8aea7761dfef1b",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-SCH03P-594829853a45f4cf-v18.zip",
+          "size": 5502226,
+          "sha256": "941856007bf8ae58e7dec705cabe1e274b8c594f9d2f6b53bf193e0ff8cc89ac"
+        }
       }
     },
     {
@@ -9381,6 +9481,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-SKY08P-1.0.2-sim.zip",
         "size": 421634,
         "sha256": "fe1c652088a169e61b24bf87aa85d2d00c68e56f7f1f71a4f6a2423e79006e3f"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "42d6ef83a808be88f2ef64bc8ac1292d5d474f08137492f31ba4aafd9de9b724",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-SKY08P-42d6ef83a808be88-v18.zip",
+          "size": 8056574,
+          "sha256": "c590516fdc69b39712339e2e98a2d0d729788542745e566be7688c6bf49ebd2e"
+        }
       }
     },
     {
@@ -9423,6 +9533,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-TME12P-1.0.2-sim.zip",
         "size": 254294,
         "sha256": "d16a15b0e7fac97e2007ab61953c4279039c1c531db354afd8f47938d2e50ca0"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "a172f2cd8aeae806e3b799d7b39c52765cf5141d28a5dd788d2d1f62490ceeb9",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-TME12P-a172f2cd8aeae806-v18.zip",
+          "size": 582962,
+          "sha256": "4d1510198af397523483ec1723b2ac0275dffc338cba32a749f0362b3baf28f5"
+        }
       }
     },
     {
@@ -9465,6 +9585,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-TSP11P-1.0.2-sim.zip",
         "size": 364096,
         "sha256": "6fb6ab429009e22e8bf464b1ee192b00c59bc20179ef79b8ca1ae60da7db872b"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "47416ad99752958b357c2c362b62d9ac4f2fe66bc49d65956dd98fa6c2c03062",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-TSP11P-47416ad99752958b-v18.zip",
+          "size": 3438430,
+          "sha256": "06459c83498deebc61ab404130a76d5a1b563e774f3ee999fb15f88287fa3897"
+        }
       }
     },
     {
@@ -9511,6 +9641,16 @@
         "url": "https://github.com/Lumbridge/OpenSCCT-Content/releases/download/content-2026.11.16/ports-WAR06P-1.0.2-sim.zip",
         "size": 463134,
         "sha256": "e147c241ed2a192b0481ed88c55c6a6fa55e7af7a78355d2a7fde1c1f03c77e1"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "ddaafb056d824e2c4043d9d833499b52333596d20c9ee17639904ca477eae6c2",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.27-2/bot-nav-ports-WAR06P-ddaafb056d824e2c-v18.zip",
+          "size": 5563098,
+          "sha256": "4488fb27e52f2ee9e25706e6004c8837b689d4415a1f048efbdd41f7274ca485"
+        }
       }
     }
   ]
