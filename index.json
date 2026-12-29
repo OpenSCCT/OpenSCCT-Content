@@ -1,7 +1,7 @@
 {
   "format": "openscct.content",
   "formatVersion": 1,
-  "updated": "2026-12-29T05:57:57Z",
+  "updated": "2026-12-29T12:59:14Z",
   "svmapFormat": "1.2",
   "shared": [
     {
@@ -9067,41 +9067,41 @@
       "code": "SCDA_BLKG1",
       "title": "Blackwing",
       "category": "ports",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "7e3e00526c8e5b7a",
-      "manifestSha256": "ead060fcb2a7c7a6a476d4d591d8211cd44d35ba5404b408b97e43a94cdf6154",
-      "treeSha256": "5a45160098f56c912246a07e11f073f430f16ed77f6c51512729f0556c3495ed",
+      "contentHash": "9a75f23e3887d022",
+      "manifestSha256": "e826242a78ebc202069a4ff1ab9080b9e944a0819e91c5a99f704db1f8ed2fa6",
+      "treeSha256": "9caef62742c0f78f475ae9e4e3064191871eef9569e2522d4dba9635bf7a212d",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/ind01_VS.sds",
         "sha256": "858ed466cbcb48d8a937115b79dcf831c09d59c1ee60fdeffc07336be4f8ed89"
       },
-      "generator": "svmbuild.scda 0.8.181 (32da16aa)",
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_BLKG1-1.0.3.zip",
-        "size": 31361874,
-        "sha256": "8f88716cda3fb09dc20a0e654cda88c9d4b03d8c82795546cf48ac0e897fd576"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_BLKG1-1.0.4.zip",
+        "size": 32637292,
+        "sha256": "b907da5c54ef94f19e810436298ee2b878c0c8aa438e2562d6b1bb321e770641"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_BLKG1-1.0.3-sim.zip",
-        "size": 2895739,
-        "sha256": "85b36c4eec554a28dc312dd96f6a3fa1cc51ac5f169d83c98b611e5184822fc4"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_BLKG1-1.0.4-sim.zip",
+        "size": 2900344,
+        "sha256": "bde0b85e779bec1aab5546d36fb6f0d2f44b1abfdbbe49999bc716402ca7d425"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "7e3e00526c8e5b7aeb8f55725ea04f4ef35f9a15cda97cd3768a0d5bcda82dbc",
+        "simHash": "9a75f23e3887d022c55f74c36610e559eab0e0cf33a9067389dd086a4716e89b",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/bot-nav-ports-SCDA_BLKG1-7e3e00526c8e5b7a-v18.zip",
-          "size": 11373374,
-          "sha256": "3674a7a56099c6ff320481efff8ecacb51458ce8bfe3db171917952f650eff26"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_BLKG1-9a75f23e3887d022-v18.zip",
+          "size": 11375554,
+          "sha256": "48495caf0d7aacc53cf9cbba3ae7adb6d836ccdd76d6392ec347ca9f53b056cc"
         }
       }
     },
@@ -9110,41 +9110,41 @@
       "code": "SCDA_BOSG2",
       "title": "Boss House",
       "category": "ports",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "d9ece1ba78510d29",
-      "manifestSha256": "b3fe66b4e94b5ef5c4684e70f728749d4ff4fe43fd4ad223f297e87844aca83e",
-      "treeSha256": "5e8dcf8e5babeebbaa90391fbcefdc841103979bd869288effdc472ccc983d4a",
+      "contentHash": "aafb8fce53e1df18",
+      "manifestSha256": "7020f10caabd7f5577360bcdaecc14d003baf42eec5af0b56452470100bcb041",
+      "treeSha256": "7b3282f81653b5687486f0ba15ddbf3dfaeee848e34b45fa918d6754779ea690",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/frq02_VS.sds",
         "sha256": "a3370e91e456e99b5e47d5479ec358330b4a389bc0c93f1657817b64539e97df"
       },
-      "generator": "svmbuild.scda 0.8.181 (32da16aa)",
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_BOSG2-1.0.3.zip",
-        "size": 31069301,
-        "sha256": "e317647a94492ff701ddf2e1f5be0fe86fa9f82d3238acda69d1293a80cdb605"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_BOSG2-1.0.4.zip",
+        "size": 36426320,
+        "sha256": "1bdd4cf06e67aeff711a244b9d32d758448e413a17301415b455093d487ef4f5"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_BOSG2-1.0.3-sim.zip",
-        "size": 3629590,
-        "sha256": "58cf7ff99a3b7cda82db8f7970ca1ae4e05db141aad25db6f14e63e29be03a93"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_BOSG2-1.0.4-sim.zip",
+        "size": 3625659,
+        "sha256": "a1206a1e2965dd4ae70dbbd498629e5b57a5ca3b9e37fa2bb053d9f0e9297acf"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "d9ece1ba78510d293e667bbb509a7cde6418fec406ccc753bb100e906db4ead3",
+        "simHash": "aafb8fce53e1df1843453ec58ab8f32f448adf03be0c06995c6406865fef3a1c",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/bot-nav-ports-SCDA_BOSG2-d9ece1ba78510d29-v18.zip",
-          "size": 7975051,
-          "sha256": "9c7ed752e6e372fc50c2521783fa7d80f0cee5b6c0b6c975984454336eb270ce"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_BOSG2-aafb8fce53e1df18-v18.zip",
+          "size": 7979464,
+          "sha256": "b6988ad507c21f2f8b3b7d634b0d703efd341d00437ebedae856845917a8d076"
         }
       }
     },
@@ -9153,41 +9153,84 @@
       "code": "SCDA_DWG",
       "title": "Dawn Waves",
       "category": "ports",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "775f56c0bdebcf71",
-      "manifestSha256": "a3d0183c8cd3a0be7d3601a9c0a1f9398bef0c233602bb74432b9da2241418ed",
-      "treeSha256": "722b9d1cd608a7c83ea739e2e9f5d36591152f3bc1f3ccaabd885a38a3671188",
+      "contentHash": "c8f71164d07ce8d1",
+      "manifestSha256": "d50f95da0a5e6ce28e5e500ce1144593856b3aadd257eead8c3fbbbb3895882c",
+      "treeSha256": "6ade8666ec718e412bcdfb569b38fe8b0e86db560a09e50cd72c87c23258416d",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/shp_VS.sds",
         "sha256": "f4835da29129dcb0c0ef72a71c558f78d8d87231d8b46745cef963d83c95bf21"
       },
-      "generator": "svmbuild.scda 0.8.181 (32da16aa)",
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_DWG-1.0.3.zip",
-        "size": 31684807,
-        "sha256": "c2204e927385a09e2dab84c79c74b0ecb4ea41e4490af7968254354b09c87669"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_DWG-1.0.4.zip",
+        "size": 34494722,
+        "sha256": "74412922302b3d23752769720ebd03f53fe24c43b6fbbf2ad666a075e856c151"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_DWG-1.0.3-sim.zip",
-        "size": 1951968,
-        "sha256": "177447f6d87d97a907e6a49823633c8f3977070a07bcce094318f8200665a496"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_DWG-1.0.4-sim.zip",
+        "size": 1957859,
+        "sha256": "118435b5432f6aef857a5a9dcdc2ffe435cde28e02bf156e2d4c515c130ba8c3"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "775f56c0bdebcf718c941c8eea1e02e3a60fd741fae9637bc554540e495a6a68",
+        "simHash": "c8f71164d07ce8d188d84b7dbc55ccd8ce35837daf9f5f33eb975154e20c816e",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/bot-nav-ports-SCDA_DWG-775f56c0bdebcf71-v18.zip",
-          "size": 10296653,
-          "sha256": "b860e29c908f5dfc538b6520ad159a9fcf9bbcb1e152c45d23a3deb9ab323a61"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_DWG-c8f71164d07ce8d1-v18.zip",
+          "size": 10300279,
+          "sha256": "84397cea5dda2bdd1e599931d4f77eb9228d69472a0aad4d0f2971e098e66da9"
+        }
+      }
+    },
+    {
+      "id": "ports/SCDA_KIN01",
+      "code": "SCDA_KIN01",
+      "title": "Kinshasa",
+      "category": "ports",
+      "version": "1.0.0",
+      "modes": [
+        "Story",
+        "DiskHunt",
+        "Deathmatch",
+        "MercDeathmatch"
+      ],
+      "contentHash": "e642c9771636cc18",
+      "manifestSha256": "6f8a12dcc2796f519d4ab4b0f3b42c97dbea20883cef86070de1280704883a52",
+      "treeSha256": "74a496b6cd822401fa1d23f82c3536dce15c3eeeadf6f8d605e03f64c242fac2",
+      "requires": [],
+      "source": {
+        "kind": "install",
+        "path": "SCDA-Online/KIN01_VS.sds",
+        "sha256": "5a9ecfe7a9a4e0ea0c7574008284d7fed239c9879b41f2257e0ea3af6ae04a08"
+      },
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
+      "full": {
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_KIN01-1.0.0.zip",
+        "size": 41487701,
+        "sha256": "f39a44d03c8144493bcfd450ee923ccbdb85e67ae2f8b512247d1bf46c9d0b21"
+      },
+      "sim": {
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_KIN01-1.0.0-sim.zip",
+        "size": 2649971,
+        "sha256": "231f0a011de81fc6308368db1c81f6bede3cd57c42cb90ca546c23497d77923c"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "e642c9771636cc186a4febac5cf31a9f1f771e8569625f2011cc8426c926226f",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_KIN01-e642c9771636cc18-v18.zip",
+          "size": 13239065,
+          "sha256": "675f23a0663df68d852ba643252f775589270852a32019bb057ec9b26699f598"
         }
       }
     },
@@ -9196,41 +9239,84 @@
       "code": "SCDA_MOTG4",
       "title": "Motorway 90",
       "category": "ports",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "2df1b03a60531744",
-      "manifestSha256": "0e4d3b41e007acfb64f8780a2f8a40b4f537bb598b6f210abb5d2f6ce6985aa7",
-      "treeSha256": "2f37ab52b8519f0329c0aff769ff553d7d08b0fcc80d63d7011639be7aa4a4ea",
+      "contentHash": "b6eea64dbb0745f3",
+      "manifestSha256": "8a573bca18dbff392bdca8d8da3abdc24813b2f7560a42a9677d6f98b3cb9992",
+      "treeSha256": "7a82d63004c8721a823561bb2f09f28b6b535d8751ce4a055990a245e5f463d7",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/ind02_VS.sds",
         "sha256": "658d4115065959af7c84bdd385b6171e5cfc24dce03ff5e3288c411e315dadb1"
       },
-      "generator": "svmbuild.scda 0.8.181 (32da16aa)",
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_MOTG4-1.0.3.zip",
-        "size": 43069918,
-        "sha256": "ab361825de242c63a05294e099908fd4963ba6e5393d9c1c81c1f3cc80e47404"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_MOTG4-1.0.4.zip",
+        "size": 61899590,
+        "sha256": "250233c4f38d979dae9915baaa9fcf5e042bef1637881510948aca8fb349a5b7"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_MOTG4-1.0.3-sim.zip",
-        "size": 3707866,
-        "sha256": "d452eda467e6fa49deaaaad00734e9dd9c0fe58238b43a00de287075d695459f"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_MOTG4-1.0.4-sim.zip",
+        "size": 3717176,
+        "sha256": "ff75cfe8e676f308224b47f0b07a8a30d28fee3e755c47b9dd499ad42003d519"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "2df1b03a605317449f9f144ccc582e3d00f446746240880037cc4c44ed240bfe",
+        "simHash": "b6eea64dbb0745f37ffa2b4c7f9c6e1a95cf3fa5a65ba6fed6c517ceddf45ce1",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/bot-nav-ports-SCDA_MOTG4-2df1b03a60531744-v18.zip",
-          "size": 10824972,
-          "sha256": "da506fd9419aedd239cbc9f1eb23bad8582c87c34649c5583fe6e5c19bd9f818"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_MOTG4-b6eea64dbb0745f3-v18.zip",
+          "size": 10921594,
+          "sha256": "7ca17c2024e79bcfbbc7c0d9b70548450d2faa2deff9420ad222a421be7dac98"
+        }
+      }
+    },
+    {
+      "id": "ports/SCDA_NSA01",
+      "code": "SCDA_NSA01",
+      "title": "Secret Base",
+      "category": "ports",
+      "version": "1.0.0",
+      "modes": [
+        "Story",
+        "DiskHunt",
+        "Deathmatch",
+        "MercDeathmatch"
+      ],
+      "contentHash": "0b80c9a35bfd3f5b",
+      "manifestSha256": "9c1e65cc2b731b787aef4ce72c28f56953e38a425a200f633652c9b898c1b6b3",
+      "treeSha256": "03fb9f7961c3bdc93f79d26e1eaba26d9355e5bd22d51d89ae5703d0eb836ac7",
+      "requires": [],
+      "source": {
+        "kind": "install",
+        "path": "SCDA-Online/NSA01_VS.sds",
+        "sha256": "abc02c74d00a05b62e0e5aa232cc3ac18597b34e923b9af3087998a1273d70de"
+      },
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
+      "full": {
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_NSA01-1.0.0.zip",
+        "size": 30725090,
+        "sha256": "726f92619b43d48f03f9f149970d23774e8c8870cda454ce1cd84bb9e58bb72b"
+      },
+      "sim": {
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_NSA01-1.0.0-sim.zip",
+        "size": 2733783,
+        "sha256": "d88e3eb17a148ebbec4c74b6f34e4be9ef0f57f53cd4598fea8f1493a2cc762e"
+      },
+      "botNavigation": {
+        "formatVersion": 18,
+        "simHash": "0b80c9a35bfd3f5bcb6c70622a12856e54b72b5d35eda4dc86015f4e4e51450f",
+        "activationMask": 0,
+        "download": {
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_NSA01-0b80c9a35bfd3f5b-v18.zip",
+          "size": 14180268,
+          "sha256": "6258f20387ec2f50dc75c3d8fc8ea746d68eb5536ef003472b9df6b22aafd4e1"
         }
       }
     },
@@ -9239,41 +9325,41 @@
       "code": "SCDA_REDG6",
       "title": "Red Diamond",
       "category": "ports",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "b001765d279b29db",
-      "manifestSha256": "82ad8e85ece100028f971b186f5e5fac30c90331046654a0bef66c355f27b579",
-      "treeSha256": "aac9eac494bd079a5f088f55cc668878e885bf92a3e3de61daf8cbe3957a25e8",
+      "contentHash": "d72057624722376b",
+      "manifestSha256": "42c81bf45299f3320672f1d8eb9d56b6482fb9698be06ca36868411d08373d41",
+      "treeSha256": "64841c76fde30c281beb3fa3b69f94481afa165cdf5d7d51b2db5cb3c61c7722",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/frq01_VS.sds",
         "sha256": "5db94dfb653f5ac0d55b1d93a3c3c4c9d3baefed4d8a5b7436facacab6404669"
       },
-      "generator": "svmbuild.scda 0.8.181 (32da16aa)",
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_REDG6-1.0.3.zip",
-        "size": 30447353,
-        "sha256": "09d33d8b7fdb5135a7dd1ede09a4459c99cacdc0e00f06a61d68ad871729ef4d"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_REDG6-1.0.4.zip",
+        "size": 32153577,
+        "sha256": "a303c944958ce90861d9daac73b6c8d6fd89b21bdce2afbfc3e905a4fb2eead8"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_REDG6-1.0.3-sim.zip",
-        "size": 3147828,
-        "sha256": "dcb243fff803eeb2b86e961c2ece2720cfb82ecd5f4dc547ab4a77a6efa5bc2a"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_REDG6-1.0.4-sim.zip",
+        "size": 3158206,
+        "sha256": "99934b0d0934fa522fea71d38c8bf1e434c90c2b42c617e6fd225c7b92ecc951"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "b001765d279b29dbda1f2a0bdd73426d96be1c9f21e2a2643d096e139f4ad7e7",
+        "simHash": "d72057624722376bee71fdcf7b4b85e3d78a1ddafe694dbacb73ea694aeaf03a",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/bot-nav-ports-SCDA_REDG6-b001765d279b29db-v18.zip",
-          "size": 8325003,
-          "sha256": "698f722b93db73aff2db2e1dbbc96ff7c2a614c17427f2a4748e30f815c02e2e"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_REDG6-d72057624722376b-v18.zip",
+          "size": 8445145,
+          "sha256": "da3399979aac2b77d7dffa7c1efd3adb7e1c5dd2449086ff286316b2451344b9"
         }
       }
     },
@@ -9282,41 +9368,41 @@
       "code": "SCDA_SLHG7",
       "title": "Slaughterhouse",
       "category": "ports",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "133079623de3af81",
-      "manifestSha256": "889afae6979031f0a737e7aedcdd30e03f435000d16c7f01dc679a4f5ba17455",
-      "treeSha256": "9bcddbfff8c5fb759dd12e2ac91c7a6c1b866a76b21cf9b92cc9404c574a4ebd",
+      "contentHash": "f7b30ee194853184",
+      "manifestSha256": "f75c7086886a5b1a67b734110aebc28e155494b38075787c3177926661598333",
+      "treeSha256": "756b9a14eba11177a4d2c2885abaec6516d67f0c045d346537e8febc5e2c6f29",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/ind04_VS.sds",
         "sha256": "57c82f7c42ecf219c185b6ec71078e7f35517322bebea64c5756f88b2b943bd2"
       },
-      "generator": "svmbuild.scda 0.8.181 (32da16aa)",
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_SLHG7-1.0.3.zip",
-        "size": 43248836,
-        "sha256": "aeccf58206d8d57fb45c979fb3f7a4cd75c875f796998e4acfd3d14970a4e83a"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_SLHG7-1.0.4.zip",
+        "size": 52642419,
+        "sha256": "3a19d82049950f4d4f852eb78befba173795d2fae768ab527597e44167b82170"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_SLHG7-1.0.3-sim.zip",
-        "size": 2690127,
-        "sha256": "11cef6714cb31021565a63e3086bae16cad12e943b0a113c05a310d0878403b0"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_SLHG7-1.0.4-sim.zip",
+        "size": 2523918,
+        "sha256": "028487e680974ceeb31426681c91b3f82b4877d7d24f2dc5523e1c0c2504fdc3"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "133079623de3af8135af6e92011fbbffefe14075482c2683b4649d022784921c",
+        "simHash": "f7b30ee194853184257df29ac896d2c950b6f89505b6040534e3f310ad529f0f",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/bot-nav-ports-SCDA_SLHG7-133079623de3af81-v18.zip",
-          "size": 8858374,
-          "sha256": "1e64a58c30e39fa7a674cf53d2b9f1f203689775e2ec04d5b79d2205f45637f3"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_SLHG7-f7b30ee194853184-v18.zip",
+          "size": 8589676,
+          "sha256": "29c4c491908168e8ec25bd979948ed51af103673b7174ed89bd72080ca07c217"
         }
       }
     },
@@ -9325,41 +9411,41 @@
       "code": "SCDA_TERG5",
       "title": "Terminus",
       "category": "ports",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "d53ab510e88ebd33",
-      "manifestSha256": "568959f3d8eab58e61ae9941857f185cfc7aecf1a26a80a017489e259c6eeaa7",
-      "treeSha256": "e26e2d3b64d6cd94dbab24be35ed89027bd35e4746b8d824015a7efc44cb8bee",
+      "contentHash": "2c12cf81451e3a12",
+      "manifestSha256": "bb79cdc674c14ca06859e20300670147ed9776b59f50d8ef438c6bd12f0aa421",
+      "treeSha256": "e500332a00c164b5a493cff1d177d557501535aa4d98a45c07199d147754e4f5",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/ind03_VS.sds",
         "sha256": "005114a841f253c5c80f3ac2e11a2565b9e58fcb39a090766334fab951af2c29"
       },
-      "generator": "svmbuild.scda 0.8.181 (32da16aa)",
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_TERG5-1.0.3.zip",
-        "size": 31772335,
-        "sha256": "4a6d7587924005c4695e96ed5a7cede138a14d04f789ea3035a72017d95cbef8"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_TERG5-1.0.4.zip",
+        "size": 37199768,
+        "sha256": "bb88d5071d0d8d8610350d88fcbe65a7c73297337664921ec4e00b9d8b79bcf1"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_TERG5-1.0.3-sim.zip",
-        "size": 2257806,
-        "sha256": "c3a7b48a471d009c47a38a22936fb33bec7923b8b79545586024cd021de410df"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_TERG5-1.0.4-sim.zip",
+        "size": 2246370,
+        "sha256": "650b268a371abe3f53714afbaae9d57c5168b63d9e498cfcb666fe20c058d3a5"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "d53ab510e88ebd33d249bca838bcab036af6bb9293f70db6b4ad10dde02af991",
+        "simHash": "2c12cf81451e3a124f77b0baaf5add64edfdbe4e98f9098e6453174ab4e9d84b",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/bot-nav-ports-SCDA_TERG5-d53ab510e88ebd33-v18.zip",
-          "size": 9409250,
-          "sha256": "8cc0dbe101bd0ebfdc78ae85bd8da871c54b966570dbd8fd13b0ce77fd1e2f6b"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_TERG5-2c12cf81451e3a12-v18.zip",
+          "size": 9458567,
+          "sha256": "d5706e8d440d4f3fc2a03df1d885f92ff0aa0e7982344567d78fd1355d0e741b"
         }
       }
     },
@@ -9368,41 +9454,41 @@
       "code": "SCDA_USSG8",
       "title": "USS Wisdom",
       "category": "ports",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "bf8a79c283f5ccec",
-      "manifestSha256": "99688e61eb5d01c394aa00d706dde381b25db625bdb69068562b6545eb84b54c",
-      "treeSha256": "c94ca7b9a218f727ee195a14eaa8f54fff46ccb1b430548a71ec300874f1e15f",
+      "contentHash": "dc41e44b8e2cdf4c",
+      "manifestSha256": "1f3660e2a0805ab355f4e8e67f4c1d625a783f01bb1fddedd6394b8dfa781f20",
+      "treeSha256": "33dda12c61fe8925cd31147f5671871bdd056f44c4553a3a0482898fa80ee1f1",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/shp02_VS.sds",
         "sha256": "49a87593d5192197475d91b7b1da7618b67fab8017f96ebd6d3ad06ccb72f310"
       },
-      "generator": "svmbuild.scda 0.8.181 (32da16aa)",
+      "generator": "svmbuild.scda 0.8.182 (6a4cce65)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_USSG8-1.0.3.zip",
-        "size": 29623281,
-        "sha256": "45e4013e56f1726e56d85e3b54e3b2bcdbb21e32b5cd15d88ac1d12d64634c3b"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_USSG8-1.0.4.zip",
+        "size": 31603677,
+        "sha256": "7659a27e97be3683fc63fafe141f170b024ca06b34532da63cbf1ce54dd16ad8"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/ports-SCDA_USSG8-1.0.3-sim.zip",
-        "size": 1775895,
-        "sha256": "a3290ca92e1f328e86e2fe5d18f2908a8ef2a4135c31e05b5a65513a58d11e8f"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/ports-SCDA_USSG8-1.0.4-sim.zip",
+        "size": 1758167,
+        "sha256": "8dcf9022069c395a4085c689068239fbaaeb7248b94ec3941ac09310ce3a3e3f"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "bf8a79c283f5ccec784223cec7504e661d91b845f5f98fc776362046ed58f360",
+        "simHash": "dc41e44b8e2cdf4c2f30c78e69850a3d52ac33db0db910a9a57c1e50510cfadc",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29/bot-nav-ports-SCDA_USSG8-bf8a79c283f5ccec-v18.zip",
-          "size": 7404026,
-          "sha256": "2233c80648d20de9950de8af8f047aee403a679bbde7a9612d89ed52ef82197a"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-2/bot-nav-ports-SCDA_USSG8-dc41e44b8e2cdf4c-v18.zip",
+          "size": 7656076,
+          "sha256": "dd29108f0c3def3c4c9595c3725adae59ca4641ad33b8287bd2df3620471a882"
         }
       }
     },
