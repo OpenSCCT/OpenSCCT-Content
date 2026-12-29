@@ -264,13 +264,17 @@ def map_files(map_dir: Path) -> list[tuple[str, Path]]:
     rows = []
     for p in sorted(map_dir.rglob("*")):
         rel = p.relative_to(map_dir).as_posix()
-        if p.is_file() and rel != bot_nav.PACK_PATH:
+        if p.is_file() and rel != bot_nav.PACK_PATH and not rel.startswith("catalog/"):
             rows.append((rel, p))
     return rows
 
 
 def catalog_entry(build: Path, code: str, name: str) -> tuple[bytes, list[tuple[str, Path]]]:
-    """catalog/entry.json and catalog/images/*.png for a map, from the build's shared/maps."""
+    """catalog/entry.json and catalog/images/*.png for a map, from the build's shared/maps. A converter
+    that writes the catalog folder itself (svmbuild.scda) keeps its own."""
+    own = build / "svmap" / code / "catalog"
+    if (own / "entry.json").is_file():
+        return (own / "entry.json").read_bytes(), [(f"catalog/images/{p.name}", p) for p in sorted((own / "images").glob("*.png"))]
     images_dir = None
     cat_path = build / "shared" / "maps" / "catalog.json"
     images = {}
@@ -359,8 +363,9 @@ class Origins:
                                 table[code] = {"map": m, "file": f}
             self.by_root[str(root)] = table
 
-    def find(self, code: str, root: Path | None, original_sha256: str) -> dict:
-        """{category, sourceName, source{...}} for a converted map."""
+    def find(self, code: str, root: Path | None, original: dict) -> dict:
+        """{category, sourceName, source{...}} for a converted map; `original` is its manifest's source file."""
+        original_sha256 = original["sha256"]
         if self.install is not None:
             p = self.install / "Packages" / "Maps" / f"{code}.sdc"
             if p.is_file() and sha256_file(p) == original_sha256:
@@ -379,6 +384,10 @@ class Origins:
                 if src and src.startswith("releases/download/"):
                     source["kind"] = "release"
                 return {"category": cat, "name": m.get("Name"), "source": source}
+        if code.startswith("SCDA_") and original.get("file", "").endswith(".sds"):
+            # Converted from an installation of Double Agent (svmbuild.scda in OpenSCCT).
+            return {"category": "ports", "name": None,
+                    "source": {"kind": "install", "path": f"SCDA-Online/{original['file']}", "sha256": original["sha256"]}}
         raise ValueError(f"{code}: not in the install and not in a downloaded maps root")
 
 
@@ -457,7 +466,7 @@ def cmd_pack(args) -> None:
                 plan["skipped"].append({"code": code, "reason": "manifest is not svmap"})
                 continue
             try:
-                origin = origins.find(code, root, manifest["source"]["original"]["sha256"])
+                origin = origins.find(code, root, manifest["source"]["original"])
             except (ValueError, KeyError) as e:
                 plan["skipped"].append({"code": code, "build": str(build), "reason": str(e)})
                 print(f"skip {code}: {e}")
@@ -479,7 +488,8 @@ def cmd_pack(args) -> None:
                 plan["skipped"].append({"code": code, "reason": f"files missing or wrong size: {bad[:5]}"})
                 print(f"skip {code}: {len(bad)} files missing or wrong size")
                 continue
-            title = map_title(build, map_dir, code, manifest, origin.get("name"))
+            own = map_dir / "catalog" / "entry.json"     # a converter that names the map itself knows better
+            title = load_json(own)["name"] if own.is_file() else map_title(build, map_dir, code, manifest, origin.get("name"))
             entry_json, cat_files = catalog_entry(build, code, title)
             listed = set(manifest.get("files", {}))
             rows = [(rel, manifest["files"][rel]["sha256"]) if rel in listed else (rel, sha256_file(p))
