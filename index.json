@@ -1,7 +1,7 @@
 {
   "format": "openscct.content",
   "formatVersion": 1,
-  "updated": "2026-12-29T18:09:54Z",
+  "updated": "2026-12-30T22:10:48Z",
   "svmapFormat": "1.2",
   "shared": [
     {
@@ -9325,41 +9325,41 @@
       "code": "SCDA_REDG6",
       "title": "Red Diamond",
       "category": "ports",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "modes": [
         "Story",
         "DiskHunt",
         "Deathmatch",
         "MercDeathmatch"
       ],
-      "contentHash": "496eb8139460bc5a",
-      "manifestSha256": "7eb1a5219885bc423f91856f67cc0e728c1c59096fb7337daf50cdd18b3666c8",
-      "treeSha256": "1e2c762c86fee6bee5415bd27f359cf31b78c94325e8302ecc01be3d2fd8f7f1",
+      "contentHash": "3e009ee3325e264c",
+      "manifestSha256": "95ebef32e509e68080a8972dd4f59fa239c3b84bebe2e6ce31dba84640a70dc6",
+      "treeSha256": "4f268498e9812fb887d356f3ce1bbdccdfc79f7cd8bcc548964e526bcebc9e45",
       "requires": [],
       "source": {
         "kind": "install",
         "path": "SCDA-Online/frq01_VS.sds",
         "sha256": "5db94dfb653f5ac0d55b1d93a3c3c4c9d3baefed4d8a5b7436facacab6404669"
       },
-      "generator": "svmbuild.scda 0.8.183 (7bd7def2)",
+      "generator": "svmbuild.scda 0.8.186 (d55e7f32)",
       "full": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-3/ports-SCDA_REDG6-1.0.5.zip",
-        "size": 33856288,
-        "sha256": "69d8e40975701c64422e0dc0422953909e000e72645298f4a9cb8bd2448152a5"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.30/ports-SCDA_REDG6-1.0.6.zip",
+        "size": 33744532,
+        "sha256": "3c77e05f5cbca1ca3d23db1ef0cffcc9ed1a1497764ba17fda25327fa3753d5e"
       },
       "sim": {
-        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-3/ports-SCDA_REDG6-1.0.5-sim.zip",
-        "size": 4810628,
-        "sha256": "d60ff0dd200bde87a88afdf48566ec307e0634bf0b1d52de570e6e2ca350560e"
+        "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.30/ports-SCDA_REDG6-1.0.6-sim.zip",
+        "size": 4698906,
+        "sha256": "af1b5eda9835b47e6e4382e3ccb62868cf1cc4e72dadb68a50fa48f37a26c883"
       },
       "botNavigation": {
         "formatVersion": 18,
-        "simHash": "496eb8139460bc5a5d092c397e583b4e6fb69cae9d46bb8a3259d2f9a39d3acc",
+        "simHash": "3e009ee3325e264cfdfd2078f1b75839cf0933a551719f1fad3920b4ff9d4f29",
         "activationMask": 0,
         "download": {
-          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.29-3/bot-nav-ports-SCDA_REDG6-496eb8139460bc5a-v18.zip",
-          "size": 9812343,
-          "sha256": "98ec0774986864d2cacc6fe958ed4a5a7f54645caaccf8e4f78414a61186f839"
+          "url": "https://github.com/OpenSCCT/OpenSCCT-Content/releases/download/content-2026.12.30/bot-nav-ports-SCDA_REDG6-3e009ee3325e264c-v18.zip",
+          "size": 9812374,
+          "sha256": "bdc3392d9ef4b07abac5c947306efc822e2cb596f6de5786979c61c45690cba5"
         }
       }
     },
